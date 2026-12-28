@@ -109,3 +109,9 @@ body {
   margin: 0 auto 15px auto;
   line-height: 55px;
 }
+
+/*stats icons*/
+.stat-icon {
+  font-size: 32px;
+  color: #4CAF4F;
+}

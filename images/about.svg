@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 360" fill="none">
+  <!-- Soft background -->
+  <ellipse cx="220" cy="322" rx="170" ry="15" fill="#E6ECEF"/>
+  <circle cx="220" cy="175" r="128" fill="#F1F8F2"/>
+
+  <!-- Central Mobile/App Frame -->
+  <rect x="148" y="64" width="152" height="240" rx="16" fill="#FFFFFF" stroke="#263238" stroke-width="3"/>
+  <rect x="166" y="84" width="116" height="44" rx="8" fill="#E8F5E9"/>
+  <circle cx="224" cy="106" r="12" fill="#4CAF4F"/>
+  <rect x="166" y="144" width="116" height="16" rx="5" fill="#ECEFF1"/>
+  <rect x="166" y="170" width="116" height="16" rx="5" fill="#ECEFF1"/>
+  <rect x="166" y="196" width="84" height="12" rx="4" fill="#CFD8DC"/>
+  <rect x="176" y="232" width="96" height="30" rx="6" fill="#4CAF4F"/>
+  <rect x="200" y="244" width="48" height="6" rx="3" fill="#FFFFFF"/>
+
+  <!-- Left Person -->
+  <rect x="92" y="235" width="12" height="78" rx="5" fill="#263238"/>
+  <rect x="110" y="235" width="12" height="78" rx="5" fill="#37474F"/>
+  <path d="M84 166 C84 156, 128 156, 128 166 L124 238 L88 238 Z" fill="#4CAF4F"/>
+  <circle cx="106" cy="138" r="16" fill="#FFD5B8"/>
+  <path d="M90 135 C90 120, 122 120, 122 135 Z" fill="#263238"/>
+  <path d="M124 182 L156 175" stroke="#FFD5B8" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- Right Person -->
+  <rect x="318" y="235" width="12" height="78" rx="5" fill="#263238"/>
+  <rect x="336" y="235" width="12" height="78" rx="5" fill="#37474F"/>
+  <path d="M312 168 C312 158, 354 158, 354 168 L350 238 L316 238 Z" fill="#263238"/>
+  <circle cx="333" cy="140" r="16" fill="#FFD5B8"/>
+  <path d="M316 138 C316 120, 350 122, 350 142 C342 134, 324 134, 316 138 Z" fill="#4CAF4F"/>
+  <path d="M316 184 L288 192" stroke="#FFD5B8" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- Floating Check Badge -->
+  <circle cx="308" cy="96" r="20" fill="#4CAF4F"/>
+  <path d="M299 96 L305 102 L318 89" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
