@@ -45,3 +45,23 @@ body {
 .nav-link:active {
   opacity: 0.6;
 }
+
+/*banner*/
+.banner-title {
+  font-size: 48px;
+  font-weight: 700;
+  color: #4D4D4D;
+}
+
+.dot {
+  height: 10px;
+  width: 10px;
+  background-color: #C8E6C9;
+  border-radius: 50%;
+  display: inline-block;
+  margin: 0 3px;
+}
+
+.dot.active {
+  background-color: #4CAF4F;
+}
