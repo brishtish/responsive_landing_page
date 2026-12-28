@@ -1,6 +1,13 @@
+html {
+  scroll-behavior: smooth;
+}
+
+section, footer {
+  scroll-margin-top: 75px;
+}
 /*main font and color*/
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Inter', Arial, Helvetica, sans-serif;
   color: #4D4D4D;
   background-color: #FFFFFF;
 }
@@ -17,18 +24,29 @@ body {
 .btn-green {
   background-color: #4CAF4F;
   color: #FFFFFF;
-  border: none;
+  border: 1px solid #4CAF4F;
   padding: 10px 24px;
   border-radius: 4px;
+  font-weight: 500;
 }
 
 .btn-green:hover {
   background-color: #388E3B;
+  border-color: #388E3B;
   color: #FFFFFF;
+}
+
+.btn-green:focus {
+  background-color: #4CAF4F;
+  color: #FFFFFF;
+  outline: 2px solid #4D4D4D;
+  box-shadow: none;
+  outline-offset: 2px;
 }
 
 .btn-green:active {
   background-color: #2E7D31;
+  border-color: #2E7D31;
   color: #FFFFFF;
 }
 
@@ -42,6 +60,11 @@ body {
   color: #4CAF4F;
 }
 
+.nav-link:focus {
+  color: #4CAF4F;
+  outline: 1px solid #4D4D4D;
+  border-radius: 4px;
+}
 .nav-link:active {
   opacity: 0.6;
 }
