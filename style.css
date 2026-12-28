@@ -88,3 +88,24 @@ body {
 .dot.active {
   background-color: #4CAF4F;
 }
+
+/*community cards*/
+.community-card {
+  background-color: #FFFFFF;
+  border: 1px solid #F0F0F0;
+  border-radius: 8px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(171, 190, 209, 0.35);
+  height: 100%;
+}
+
+.icon-box {
+  width: 55px;
+  height: 55px;
+  background-color: #E8F5E9;
+  color: #4CAF4F;
+  font-size: 26px;
+  border-radius: 10px;
+  margin: 0 auto 15px auto;
+  line-height: 55px;
+}
