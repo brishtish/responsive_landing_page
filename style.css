@@ -1,0 +1,47 @@
+/*main font and color*/
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #4D4D4D;
+  background-color: #FFFFFF;
+}
+
+.bg-silver {
+  background-color: #F5F7FA;
+}
+
+.text-green {
+  color: #4CAF4F;
+}
+
+/*green button*/
+.btn-green {
+  background-color: #4CAF4F;
+  color: #FFFFFF;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 4px;
+}
+
+.btn-green:hover {
+  background-color: #388E3B;
+  color: #FFFFFF;
+}
+
+.btn-green:active {
+  background-color: #2E7D31;
+  color: #FFFFFF;
+}
+
+/*navbar links*/
+.nav-link {
+  color: #263238;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #4CAF4F;
+}
+
+.nav-link:active {
+  opacity: 0.6;
+}
