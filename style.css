@@ -124,3 +124,37 @@ body {
   border-radius: 8px;
   box-shadow: 0 8px 16px rgba(171, 190, 209, 0.4);
 }
+
+/*blog cards*/
+.blog-img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.blog-box {
+  background-color: #F5F7FA;
+  width: 85%;
+  margin: -60px auto 0 auto;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 8px 16px rgba(171, 190, 209, 0.4);
+  position: relative;
+}
+
+.green-link {
+  color: #4CAF4F;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.green-link:hover {
+  color: #388E3B;
+  text-decoration: underline;
+}
+
+.green-link:focus {
+  outline: 1px solid #4D4D4D;
+  border-radius: 3px;
+}
